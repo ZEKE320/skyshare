@@ -15,16 +15,16 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.4.1",
-    "@astrojs/cloudflare": "^8.1.0",
+    "@astrojs/cloudflare": "^12.6.12",
     "@astrojs/partytown": "^2.0.4",
     "@astrojs/react": "^3.0.9",
-    "@astrojs/tailwind": "^5.1.0",
+    "@astrojs/tailwind": "^5.1.5",
     "@atproto/api": "^0.9.2",
     "@types/js-base64": "^3.3.1",
     "@types/node": "^20.11.16",
     "@types/react": "^18.2.47",
     "@types/react-dom": "^18.2.18",
-    "astro": "^4.1.2",
+    "astro": "^5.16.6",
     "browser-image-compression": "^2.0.2",
     "cheerio": "^1.0.0-rc.12",
     "js-base64": "^3.7.6",
@@ -40,7 +40,7 @@
     "zod": "^3.22.4"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.27.1",
+    "@changesets/cli": "^2.29.8",
     "@types/jest": "^29.5.12",
     "@types/markdown-it": "^13.0.7",
     "@types/twitter-text": "^3.1.10",
